@@ -9,7 +9,7 @@ resource "aws_vpc" "production" {
     Environment = "production"
     Project     = "static-infrastructure"
     ManagedBy   = "manual-deployment"
-    Region      = "us-east-1"
+    Region      = "eu-north-1"
     AccountID   = "123456789"
   }
 }
@@ -17,7 +17,7 @@ resource "aws_vpc" "production" {
 resource "aws_subnet" "private" {
   vpc_id                  = aws_vpc.production.id
   cidr_block              = "10.0.1.0/24"
-  availability_zone       = "us-east-1a"
+  availability_zone       = "eu-north-1a"
   map_public_ip_on_launch = false
 
   tags = {
@@ -25,8 +25,8 @@ resource "aws_subnet" "private" {
     Environment = "production"
     Project     = "static-infrastructure"
     ManagedBy   = "terraform"
-    Region      = "us-east-1"
-    AZ          = "us-east-1a"
+    Region      = "eu-north-1"
+    AZ          = "eu-north-1a"
   }
 }
 
@@ -38,6 +38,6 @@ resource "aws_route_table" "static" {
     Environment = "production"
     Project     = "static-infrastructure"
     ManagedBy   = "terraform"
-    Region      = "us-east-1"
+    Region      = "eu-north-1"
   }
 }

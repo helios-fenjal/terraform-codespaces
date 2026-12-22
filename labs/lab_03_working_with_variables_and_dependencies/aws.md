@@ -125,7 +125,7 @@ terraform {
 }
 
 provider "aws" {
-  region = "us-east-1"
+  region = "eu-north-1"
   
   default_tags {
     tags = {
@@ -198,7 +198,7 @@ Apply complete! Resources: 0 added, 0 changed, 0 destroyed.
 
 Outputs:
 
-vpc_arn = "arn:aws:ec2:us-east-1:1234567890:vpc/vpc-xxxxxxxxxxx"
+vpc_arn = "arn:aws:ec2:eu-north-1:1234567890:vpc/vpc-xxxxxxxxxxx"
 vpc_cidr = "10.0.0.0/16"
 vpc_id = "vpc-xxxxxxxxxxx"
 ```

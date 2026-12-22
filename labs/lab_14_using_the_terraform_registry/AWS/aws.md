@@ -222,7 +222,7 @@ Add to `variables.tf`:
 variable "region" {
   description = "AWS region for the VPC availability zones"
   type        = string
-  default     = "us-east-1"
+  default     = "eu-north-1"
 }
 
 variable "vpc_cidr" {

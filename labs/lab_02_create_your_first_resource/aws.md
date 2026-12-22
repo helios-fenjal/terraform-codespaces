@@ -96,7 +96,7 @@ Review the proposed changes and type `yes` when prompted to confirm.
 
 Verify the VPC creation using the AWS CLI:
 ```bash
-aws ec2 describe-vpcs --filters "Name=tag:Name,Values=terraform-course" --region=us-east-1 # Update your region, if different
+aws ec2 describe-vpcs --filters "Name=tag:Name,Values=terraform-course" --region=eu-north-1 # Update your region, if different
 ```
 
 ### 8. Update the VPC Resource

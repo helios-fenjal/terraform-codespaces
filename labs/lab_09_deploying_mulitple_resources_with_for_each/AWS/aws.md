@@ -70,9 +70,9 @@ variable "subnet_azs" {
   description = "Map of subnet availability zones"
   type        = map(string)
   default = {
-    "public"   = "us-east-1a"
-    "private1" = "us-east-1b"
-    "private2" = "us-east-1c"
+    "public"   = "eu-north-1a"
+    "private1" = "eu-north-1b"
+    "private2" = "eu-north-1c"
   }
 }
 
@@ -286,8 +286,8 @@ variable "subnet_azs" {
   description = "Map of subnet availability zones"
   type        = map(string)
   default = {
-    "public"   = "us-east-1a"
-    "private1" = "us-east-1b"
+    "public"   = "eu-north-1a"
+    "private1" = "eu-north-1b"
                               # <-- Removed "private2" subnet AZ
   }
 }

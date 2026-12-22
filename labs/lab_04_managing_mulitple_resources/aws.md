@@ -38,7 +38,7 @@ variable "private_subnet_cidr" {
 variable "availability_zone" {
   description = "Availability zone for subnets"
   type        = string
-  default     = "us-east-1a"
+  default     = "eu-north-1a"
 }
 ```
 
@@ -195,7 +195,7 @@ Add the subnet CIDR values to your existing `terraform.tfvars`:
 # Subnet Variables
 public_subnet_cidr  = "10.0.1.0/24"
 private_subnet_cidr = "10.0.2.0/24"
-availability_zone   = us-east-1a
+availability_zone   = eu-north-1a
 ```
 
 ### 8. Apply the Configuration
@@ -207,7 +207,7 @@ terraform validate
 terraform plan
 ```
 
-> Notice that you get an error, stating that variables are not allowed here. This is because the value for `availability_zone` in our `terraform.tfvars` file was not added as a string - it's missing double-quotes ("). You probably got an error like this (see how the error message gives you the file name (`terraform.tfvars`), the line where the error was caught (`line 6`), the code that is causing the error (`availability_zone = us-east-1a`), and the error message at the bottom):
+> Notice that you get an error, stating that variables are not allowed here. This is because the value for `availability_zone` in our `terraform.tfvars` file was not added as a string - it's missing double-quotes ("). You probably got an error like this (see how the error message gives you the file name (`terraform.tfvars`), the line where the error was caught (`line 6`), the code that is causing the error (`availability_zone = eu-north-1a`), and the error message at the bottom):
 
 ```bash
 terraform git:(main) ✗ terraform plan
@@ -215,7 +215,7 @@ terraform git:(main) ✗ terraform plan
 │ Error: Variables not allowed
 │ 
 │   on terraform.tfvars line 6:
-│    6: availability_zone   = us-east-1a
+│    6: availability_zone   = eu-north-1a
 │ 
 │ Variables may not be used here.
 ```
@@ -224,7 +224,7 @@ terraform git:(main) ✗ terraform plan
 
 Put double-quotes around the value for `availability_zone` in our `terraform.tfvars` fileas shown below:
 ```hcl
-availability_zone = "us-east-1a"
+availability_zone = "eu-north-1a"
 ```
 
 Now run a terraform plan again, and it should successful create a plan.

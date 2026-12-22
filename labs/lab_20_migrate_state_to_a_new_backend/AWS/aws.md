@@ -55,7 +55,7 @@ provider "aws" {
 variable "aws_region" {
   description = "AWS region to deploy resources"
   type        = string
-  default     = "us-east-1"
+  default     = "eu-north-1"
 }
 
 variable "prefix" {
@@ -134,7 +134,7 @@ terraform {
 }
 
 provider "aws" {
-  region = "us-east-1"
+  region = "eu-north-1"
 }
 
 # Used to build a globally unique bucket name
@@ -251,7 +251,7 @@ terraform {
   backend "s3" {
     bucket       = "<YOUR_STATE_BUCKET_NAME>"
     key          = "networking/terraform.tfstate"
-    region       = "us-east-1"
+    region       = "eu-north-1"
     use_lockfile = true
     encrypt      = true
   }

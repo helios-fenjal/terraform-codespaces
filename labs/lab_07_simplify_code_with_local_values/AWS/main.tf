@@ -5,12 +5,12 @@ resource "aws_vpc" "main" {
   enable_dns_support   = true
 
   tags = {
-    Name        = "production-vpc-us-east-1"
+    Name        = "production-vpc-eu-north-1"
     Environment = "production"
     Project     = "terraform-demo"
     Owner       = "infrastructure-team"
     CostCenter  = "cc-1234"
-    Region      = "us-east-1"
+    Region      = "eu-north-1"
     ManagedBy   = "terraform"
   }
 }
@@ -18,16 +18,16 @@ resource "aws_vpc" "main" {
 resource "aws_subnet" "public_a" {
   vpc_id                  = aws_vpc.main.id
   cidr_block              = "10.0.1.0/24"
-  availability_zone       = "us-east-1a"
+  availability_zone       = "eu-north-1a"
   map_public_ip_on_launch = true
 
   tags = {
-    Name        = "production-public-subnet-us-east-1a"
+    Name        = "production-public-subnet-eu-north-1a"
     Environment = "production"
     Project     = "terraform-demo"
     Owner       = "infrastructure-team"
     CostCenter  = "cc-1234"
-    Region      = "us-east-1"
+    Region      = "eu-north-1"
     ManagedBy   = "terraform"
     Tier        = "public"
   }
@@ -36,16 +36,16 @@ resource "aws_subnet" "public_a" {
 resource "aws_subnet" "public_b" {
   vpc_id                  = aws_vpc.main.id
   cidr_block              = "10.0.2.0/24"
-  availability_zone       = "us-east-1b"
+  availability_zone       = "eu-north-1b"
   map_public_ip_on_launch = true
 
   tags = {
-    Name        = "production-public-subnet-us-east-1b"
+    Name        = "production-public-subnet-eu-north-1b"
     Environment = "production"
     Project     = "terraform-demo"
     Owner       = "infrastructure-team"
     CostCenter  = "cc-1234"
-    Region      = "us-east-1"
+    Region      = "eu-north-1"
     ManagedBy   = "terraform"
     Tier        = "public"
   }
@@ -54,16 +54,16 @@ resource "aws_subnet" "public_b" {
 resource "aws_subnet" "private_a" {
   vpc_id                  = aws_vpc.main.id
   cidr_block              = "10.0.3.0/24"
-  availability_zone       = "us-east-1a"
+  availability_zone       = "eu-north-1a"
   map_public_ip_on_launch = false
 
   tags = {
-    Name        = "production-private-subnet-us-east-1a"
+    Name        = "production-private-subnet-eu-north-1a"
     Environment = "production"
     Project     = "terraform-demo"
     Owner       = "infrastructure-team"
     CostCenter  = "cc-1234"
-    Region      = "us-east-1"
+    Region      = "eu-north-1"
     ManagedBy   = "terraform"
     Tier        = "private"
   }
@@ -72,16 +72,16 @@ resource "aws_subnet" "private_a" {
 resource "aws_subnet" "private_b" {
   vpc_id                  = aws_vpc.main.id
   cidr_block              = "10.0.4.0/24"
-  availability_zone       = "us-east-1b"
+  availability_zone       = "eu-north-1b"
   map_public_ip_on_launch = false
 
   tags = {
-    Name        = "production-private-subnet-us-east-1b"
+    Name        = "production-private-subnet-eu-north-1b"
     Environment = "production"
     Project     = "terraform-demo"
     Owner       = "infrastructure-team"
     CostCenter  = "cc-1234"
-    Region      = "us-east-1"
+    Region      = "eu-north-1"
     ManagedBy   = "terraform"
     Tier        = "private"
   }
@@ -119,7 +119,7 @@ resource "aws_security_group" "web" {
     Project     = "terraform-demo"
     Owner       = "infrastructure-team"
     CostCenter  = "cc-1234"
-    Region      = "us-east-1"
+    Region      = "eu-north-1"
     ManagedBy   = "terraform"
   }
 }

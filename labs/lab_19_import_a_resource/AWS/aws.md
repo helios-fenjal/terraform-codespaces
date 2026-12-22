@@ -20,7 +20,7 @@ Note: AWS credentials are required for this lab. Export them — along with a de
 ```bash
 export AWS_ACCESS_KEY_ID="your_access_key"
 export AWS_SECRET_ACCESS_KEY="your_secret_key"
-export AWS_DEFAULT_REGION="us-east-1"
+export AWS_DEFAULT_REGION="eu-north-1"
 ```
 
 ## How to Use This Hands-On Lab
@@ -64,7 +64,7 @@ provider "aws" {
 variable "aws_region" {
   description = "AWS region where the Lab 18 resources live"
   type        = string
-  default     = "us-east-1"
+  default     = "eu-north-1"
 }
 
 variable "prefix" {

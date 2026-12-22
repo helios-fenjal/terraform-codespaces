@@ -78,7 +78,7 @@ Add the following content to `variables.tf` if it doesn't already exist:
 variable "region" {
   description = "AWS region to deploy resources"
   type        = string
-  default     = "us-east-1"
+  default     = "eu-north-1"
 }
 
 variable "environment" {
